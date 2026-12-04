@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ANSHURAJ SAH — Creative Producer &amp; AI Strategist</title>
+  <meta name="description" content="Official portfolio of Anshuraj Sah — Creative Producer, AI Strategist, Motion Designer, and Founder of Titanix Media. Based in West Delhi, India.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23000'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' fill='%23ff0000' font-family='Impact,sans-serif' font-size='40'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Roboto+Condensed:wght@300;400;700&family=Six+Caps&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bess-site" id="top">
+    <a class="bess-skip-link" href="#about">SKIP TO CONTENT</a>
+
+    <!-- Sticky Right Menu Tab (Visible on scroll) -->
+    <button class="bess-sticky-menu" id="sticky-menu-btn" aria-label="Open menu" data-visible="false">
+      <span class="bess-rolling-label">
+        <span>MENU</span>
+        <span aria-hidden="true">MENU</span>
+      </span>
+    </button>
+
+    <main>
+      <!-- ==================== HERO CAROUSEL ==================== -->
+      <section class="bess-home-hero" aria-label="Featured Creative Work" aria-roledescription="carousel">
+        <!-- Ambient Backdrops -->
+        <div class="bess-hero-backgrounds" aria-hidden="true">
+          <div class="bess-hero-backdrop tone-teal" data-slide="0" data-active="true">
+            <img src="assets/ansh-teal.jpg" alt="" loading="eager">
+          </div>
+          <div class="bess-hero-backdrop tone-crimson" data-slide="1" data-active="false">
+            <img src="assets/ansh-portrait.jpg" alt="" loading="eager">
+          </div>
+          <div class="bess-hero-backdrop tone-noir" data-slide="2" data-active="false">
+            <img src="assets/ansh-teal.jpg" alt="" loading="eager">
+          </div>
+          <div class="bess-hero-backdrop tone-amber" data-slide="3" data-active="false">
+            <img src="assets/ansh-origin.jpg" alt="" loading="eager">
+          </div>
+        </div>
+        <div class="bess-hero-shade" aria-hidden="true"></div>
+        <canvas class="bess-hero-canvas" id="hero-grain-canvas" aria-hidden="true"></canvas>
+
+        <!-- Header -->
+        <header class="bess-header">
+          <a class="bess-wordmark" href="#top" aria-label="Anshuraj Sah, home">
+            <span class="bess-letter-word" data-split="ANSHURAJ">ANSHURAJ</span>
+            <span class="bess-wordmark-tag">CREATIVE PRODUCER</span>
+          </a>
+          <button class="bess-menu-trigger" id="header-menu-btn" aria-label="MENU" aria-haspopup="dialog" aria-expanded="false" aria-controls="site-menu-dialog">
+            <span class="bess-rolling-label">
+              <span>MENU</span>
+              <span aria-hidden="true">MENU</span>
+            </span>
+          </button>
+        </header>
+
+        <!-- Featured Center Showcase -->
+        <div class="bess-featured" id="hero-swipe-area">
+          <div class="bess-featured-image" id="hero-card-open" role="button" tabindex="0" aria-label="Open selected work details">
+            <div class="bess-featured-slide-img grade-0" data-slide="0" data-active="true">
+              <img src="assets/ansh-teal.jpg" alt="Titanix Media — Creative Producer Anshuraj Sah">
+            </div>
+            <div class="bess-featured-slide-img grade-1" data-slide="1" data-active="false">
+              <img src="assets/ansh-teal.jpg" alt="Short-Form &amp; Explainer Production Suite">
+            </div>
+            <div class="bess-featured-slide-img grade-2" data-slide="2" data-active="false">
+              <img src="assets/ansh-portrait.jpg" alt="YouTube Channel &amp; Digital Production">
+            </div>
+            <div class="bess-featured-slide-img grade-3" data-slide="3" data-active="false">
+              <img src="assets/ansh-origin.jpg" alt="Gaming &amp; Pop-Culture Curation">
+            </div>
+          </div>
+
+          <div class="bess-caption-stack">
+            <!-- Slide 0 -->
+            <div class="bess-featured-caption" data-slide="0" data-active="true" aria-hidden="false">
+              <h1>
+                <button type="button" data-open-project="titanix">
+                  <span class="bess-letter-word" data-split="TITANIX MEDIA">TITANIX MEDIA</span>
+                </button>
+              </h1>
+              <div class="bess-featured-meta">
+                <span>FOUNDER &amp; PRODUCER</span>
+                <span>DIGITAL MEDIA AGENCY • 2026</span>
+              </div>
+            </div>
+
+            <!-- Slide 1 -->
+            <div class="bess-featured-caption" data-slide="1" data-active="false" aria-hidden="true">
+              <h1>
+                <button type="button" data-open-project="explainer">
+                  <span class="bess-letter-word" data-split="EXPLAINER SUITE">EXPLAINER SUITE</span>
+                </button>
+              </h1>
+              <div class="bess-featured-meta">
+                <span>MOTION &amp; STORYTELLING</span>
+                <span>60S / 10M FORMAT</span>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="bess-featured-caption" data-slide="2" data-active="false" aria-hidden="true">
+              <h1>
+                <button type="button" data-open-project="youtube">
+                  <span class="bess-letter-word" data-split="YT CHANNEL LAB">YT CHANNEL LAB</span>
+                </button>
+              </h1>
+              <div class="bess-featured-meta">
+                <span>DIGITAL PRODUCER</span>
+                <span>INDEPENDENT PROJECT</span>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="bess-featured-caption" data-slide="3" data-active="false" aria-hidden="true">
+              <h1>
+                <button type="button" data-open-project="community">
+                  <span class="bess-letter-word" data-split="CULTURE &amp; GAMING">CULTURE &amp; GAMING</span>
+                </button>
+              </h1>
+              <div class="bess-featured-meta">
+                <span>SOCIAL MEDIA CURATOR</span>
+                <span>INSTAGRAM COMMUNITY</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="bess-sr-only" id="carousel-live" role="status" aria-live="polite">Titanix Media</p>
+
+        <!-- Carousel Prev / Next Arrows -->
+        <button class="bess-carousel-arrow bess-carousel-prev" id="prev-slide-btn" aria-label="Previous project" title="Previous project">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+          </svg>
+        </button>
+        <button class="bess-carousel-arrow bess-carousel-next" id="next-slide-btn" aria-label="Next project" title="Next project">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+          </svg>
+        </button>
+
+        <!-- Bottom-Left Thumbnail Strip -->
+        <div class="bess-thumbnails" role="group" aria-label="Choose a project">
+          <button type="button" data-select-slide="0" aria-label="Show Titanix Media" aria-pressed="true" title="Titanix Media">
+            <span class="bess-thumbnail-image">
+              <img src="assets/ansh-teal.jpg" alt="" style="filter: contrast(1.1) brightness(0.8);">
+              <span class="bess-thumbnail-marker">view</span>
+              <span class="bess-thumbnail-new">new</span>
+            </span>
+            <span class="bess-thumbnail-line"></span>
+          </button>
+          <button type="button" data-select-slide="1" aria-label="Show Explainer Suite" aria-pressed="false" title="Explainer Suite">
+            <span class="bess-thumbnail-image">
+              <img src="assets/ansh-teal.jpg" alt="" style="filter: grayscale(100%) contrast(1.25);">
+              <span class="bess-thumbnail-marker">view</span>
+            </span>
+            <span class="bess-thumbnail-line"></span>
+          </button>
+          <button type="button" data-select-slide="2" aria-label="Show YT Channel Lab" aria-pressed="false" title="YT Channel Lab">
+            <span class="bess-thumbnail-image">
+              <img src="assets/ansh-portrait.jpg" alt="" style="object-position: center 20%;">
+              <span class="bess-thumbnail-marker">view</span>
+            </span>
+            <span class="bess-thumbnail-line"></span>
+          </button>
+          <button type="button" data-select-slide="3" aria-label="Show Culture &amp; Gaming" aria-pressed="false" title="Culture &amp; Gaming">
+            <span class="bess-thumbnail-image">
+              <img src="assets/ansh-origin.jpg" alt="">
+              <span class="bess-thumbnail-marker">view</span>
+            </span>
+            <span class="bess-thumbnail-line"></span>
+          </button>
+        </div>
+      </section>
+
+      <!-- ==================== STICKY SCROLL ABOUT SECTION ==================== -->
+      <section class="bess-frame-section" id="about" aria-labelledby="about-heading">
+        <div class="bess-about bess-frame-scene" id="about-scene">
+          <img class="bess-frame-photo" id="about-photo" src="assets/ansh-teal.jpg" alt="Anshuraj Sah — moody studio portrait">
+
+          <div class="bess-about-top">
+            <span data-frame-reveal>BASED IN <b>WEST DELHI</b><br>UTTAM NAGAR — 110059</span>
+            <span data-frame-reveal>NEW DELHI, INDIA<br>AVAILABLE WORLDWIDE</span>
+            <div data-frame-reveal>
+              <strong>CREATIVE<br>PRODUCER</strong>
+              <span>FOUNDER @ TITANIX MEDIA</span>
+            </div>
+          </div>
+
+          <div class="bess-about-bio">
+            <h2 id="about-heading" data-frame-reveal>
+              <svg class="bess-eye" viewBox="0 0 64 42" fill="none" aria-hidden="true">
+                <path d="M2 21C10 7 21 2 32 2C43 2 54 7 62 21C54 35 43 40 32 40C21 40 10 35 2 21Z" stroke="currentColor" stroke-width="3"/>
+                <circle cx="32" cy="21" r="9" fill="currentColor"/>
+              </svg>
+              ANSHU<br>RAJ
+            </h2>
+            <p data-frame-reveal>
+              Creative strategist, AI-native producer, and digital media coordinator crafting high-retention stories at the edge of AI &amp; motion. Skilled in generative AI workflows, kinetic typography, viral 3-second hooks, and fast-paced multi-platform production.
+            </p>
+          </div>
+
+          <div class="bess-frame-line" data-frame-reveal aria-hidden="true">
+            <span class="bess-half-circle" id="about-scrub-dot"></span>
+          </div>
+
+          <button type="button" class="bess-new-release" id="open-resume-from-about" data-frame-reveal>
+            <span class="bess-release-square" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 7h10v10"></path>
+                <path d="M7 17 17 7"></path>
+              </svg>
+            </span>
+            <span>
+              EDUCATION &amp; FULL DOSSIER
+              <strong>B.COM — UNIVERSITY OF DELHI<br>/ 2026 — PRESENT</strong>
+            </span>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== RED EDITORIAL FOOTER ==================== -->
+    <footer class="bess-footer" id="contact">
+      <nav aria-label="Primary navigation" class="bess-footer-nav">
+        <a href="#top" class="bess-nav-link">
+          <span class="bess-rolling-label">
+            <span>HOME</span>
+            <span aria-hidden="true">HOME</span>
+          </span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 7h10v10"></path>
+            <path d="M7 17 17 7"></path>
+          </svg>
+        </a>
+
+        <a href="#about" class="bess-nav-link">
+          <span class="bess-rolling-label">
+            <span>ABOUT</span>
+            <span aria-hidden="true">ABOUT</span>
+          </span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 7h10v10"></path>
+            <path d="M7 17 17 7"></path>
+          </svg>
+        </a>
+
+        <button type="button" class="bess-nav-link" id="open-resume-btn">
+          <span class="bess-rolling-label">
+            <span>RESUME &amp; ARSENAL</span>
+            <span aria-hidden="true">RESUME &amp; ARSENAL</span>
+          </span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 7h10v10"></path>
+            <path d="M7 17 17 7"></path>
+          </svg>
+        </button>
+
+        <section class="bess-songs" aria-labelledby="work-heading">
+          <h2 id="work-heading">MY WORK</h2>
+          <div class="bess-song-list">
+            <button type="button" class="bess-song-row" data-open-project="titanix">
+              <span class="bess-song-name">TITANIX MEDIA <span class="bess-song-tag">AGENCY VENTURE</span></span>
+              <span class="bess-song-preview" aria-hidden="true"><img src="assets/ansh-teal.jpg" alt=""></span>
+              <span class="bess-song-action">
+                <span class="bess-rolling-label"><span>View</span><span aria-hidden="true">View</span></span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+              </span>
+            </button>
+
+            <button type="button" class="bess-song-row" data-open-project="explainer">
+              <span class="bess-song-name">EXPLAINER SUITE <span class="bess-song-tag">MOTION &amp; REELS</span></span>
+              <span class="bess-song-preview" aria-hidden="true"><img src="assets/ansh-teal.jpg" alt="" style="filter: grayscale(100%) contrast(1.2);"></span>
+              <span class="bess-song-action">
+                <span class="bess-rolling-label"><span>View</span><span aria-hidden="true">View</span></span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+              </span>
+            </button>
+
+            <button type="button" class="bess-song-row" data-open-project="youtube">
+              <span class="bess-song-name">YT CHANNEL LAB <span class="bess-song-tag">INDEPENDENT</span></span>
+              <span class="bess-song-preview" aria-hidden="true"><img src="assets/ansh-portrait.jpg" alt=""></span>
+              <span class="bess-song-action">
+                <span class="bess-rolling-label"><span>View</span><span aria-hidden="true">View</span></span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+              </span>
+            </button>
+
+            <button type="button" class="bess-song-row" data-open-project="community">
+              <span class="bess-song-name">CULTURE &amp; GAMING <span class="bess-song-tag">INSTAGRAM</span></span>
+              <span class="bess-song-preview" aria-hidden="true"><img src="assets/ansh-origin.jpg" alt=""></span>
+              <span class="bess-song-action">
+                <span class="bess-rolling-label"><span>View</span><span aria-hidden="true">View</span></span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+              </span>
+            </button>
+          </div>
+        </section>
+
+        <span class="bess-contact-heading">CONTACT</span>
+      </nav>
+
+      <div class="bess-footer-bottom">
+        <div class="bess-creator">
+          <svg class="lucide-smile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
+            <line x1="9" y1="9" x2="9.01" y2="9"></line>
+            <line x1="15" y1="9" x2="15.01" y2="9"></line>
+          </svg>
+          <p>Ready for Creative Intern &amp; Producer roles.<br>Let's build something unforgettable.</p>
+          <a class="bess-email bess-nav-link" href="mailto:anshurajkumarsah@gmail.com" id="copy-email-link">
+            <span class="bess-rolling-label">
+              <span>anshurajkumarsah@gmail.com</span>
+              <span aria-hidden="true">anshurajkumarsah@gmail.com</span>
+            </span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 7h10v10"></path>
+              <path d="M7 17 17 7"></path>
+            </svg>
+          </a>
+          <a class="bess-phone-link" href="tel:+918448343896">+91 8448343896</a>
+          <span class="bess-credit">ANSHURAJ SAH // TITANIX MEDIA • DELHI, IN</span>
+        </div>
+
+        <div class="bess-contact">
+          <p>Uttam Nagar, West Delhi — 110059.<br>Available for BTS shoots &amp; remote production worldwide.</p>
+          <p class="bess-guitarist">Founder of Titanix Media</p>
+          <strong class="bess-listen-label">Core Arsenal (Click to inspect)</strong>
+          <div class="bess-social-icons">
+            <button type="button" data-open-resume="skills" title="AI &amp; Creative Tech" aria-label="AI and Creative Tech">AI</button>
+            <button type="button" data-open-resume="skills" title="Visual &amp; Motion Design" aria-label="Visual and Motion Design">FX</button>
+            <button type="button" data-open-resume="skills" title="Content &amp; Social Strategy" aria-label="Content and Social Strategy">YT</button>
+            <button type="button" data-open-resume="education" title="University of Delhi (B.Com)" aria-label="Education Credentials">DU</button>
+            <button type="button" data-open-resume="origin" title="Origin Story &amp; Photos" aria-label="Origin Story">01</button>
+          </div>
+        </div>
+
+        <div class="bess-social-names">
+          <button type="button" data-open-resume="all">
+            <span class="bess-rolling-label"><span>Resume</span><span aria-hidden="true">Resume</span></span>
+          </button>
+          <button type="button" data-open-resume="origin">
+            <span class="bess-rolling-label"><span>Origin</span><span aria-hidden="true">Origin</span></span>
+          </button>
+          <a href="mailto:anshurajkumarsah@gmail.com">
+            <span class="bess-rolling-label"><span>Email</span><span aria-hidden="true">Email</span></span>
+          </a>
+          <a class="bess-back-top" href="#top">BACK TO TOP ↑</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ==================== SLIDE-DOWN MENU DIALOG ==================== -->
+    <dialog id="site-menu-dialog" class="bess-site bess-menu-panel" aria-label="Main Menu">
+      <div class="bess-menu-bar">
+        <button type="button" class="bess-menu-trigger" id="close-menu-btn" aria-label="Close menu">
+          <span class="bess-rolling-label">
+            <span>CLOSE ×</span>
+            <span aria-hidden="true">CLOSE ×</span>
+          </span>
+        </button>
+      </div>
+      <div>
+        <div class="bess-footer">
+          <nav aria-label="Drawer navigation" class="bess-footer-nav">
+            <a href="#top" class="bess-nav-link" data-menu-close>
+              <span class="bess-rolling-label"><span>HOME</span><span aria-hidden="true">HOME</span></span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+            </a>
+            <a href="#about" class="bess-nav-link" data-menu-close>
+              <span class="bess-rolling-label"><span>ABOUT</span><span aria-hidden="true">ABOUT</span></span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+            </a>
+            <button type="button" class="bess-nav-link" data-menu-close data-open-resume="all">
+              <span class="bess-rolling-label"><span>RESUME &amp; ARSENAL</span><span aria-hidden="true">RESUME &amp; ARSENAL</span></span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+            </button>
+
+            <section class="bess-songs">
+              <h2>MY WORK</h2>
+              <div class="bess-song-list">
+                <button type="button" class="bess-song-row" data-menu-close data-open-project="titanix">
+                  <span class="bess-song-name">TITANIX MEDIA</span>
+                  <span class="bess-song-action"><span>View ↗</span></span>
+                </button>
+                <button type="button" class="bess-song-row" data-menu-close data-open-project="explainer">
+                  <span class="bess-song-name">EXPLAINER SUITE</span>
+                  <span class="bess-song-action"><span>View ↗</span></span>
+                </button>
+                <button type="button" class="bess-song-row" data-menu-close data-open-project="youtube">
+                  <span class="bess-song-name">YT CHANNEL LAB</span>
+                  <span class="bess-song-action"><span>View ↗</span></span>
+                </button>
+                <button type="button" class="bess-song-row" data-menu-close data-open-project="community">
+                  <span class="bess-song-name">CULTURE &amp; GAMING</span>
+                  <span class="bess-song-action"><span>View ↗</span></span>
+                </button>
+              </div>
+            </section>
+          </nav>
+
+          <div class="bess-footer-bottom">
+            <div class="bess-creator">
+              <a class="bess-email bess-nav-link" href="mailto:anshurajkumarsah@gmail.com">
+                <span>anshurajkumarsah@gmail.com</span>
+              </a>
+              <a class="bess-phone-link" href="tel:+918448343896">+91 8448343896</a>
+            </div>
+            <div class="bess-contact">
+              <p>Uttam Nagar, West Delhi — 110059<br>Founder, Titanix Media</p>
+            </div>
+            <div class="bess-social-names">
+              <a href="#contact" data-menu-close>Contact</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- ==================== PROJECT & RESUME DOSSIER DIALOG ==================== -->
+    <dialog id="dossier-dialog" class="bess-dossier-dialog" aria-label="Dossier Details">
+      <div class="bess-dossier-bar">
+        <span class="bess-dossier-brand" id="dossier-bar-label">ANSHURAJ SAH // DOSSIER</span>
+        <button type="button" class="bess-dossier-close" id="close-dossier-btn">CLOSE ×</button>
+      </div>
+      <div id="dossier-content"></div>
+    </dialog>
+
+    <div class="bess-toast" id="toast" role="status" aria-live="polite">COPIED EMAIL TO CLIPBOARD</div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
